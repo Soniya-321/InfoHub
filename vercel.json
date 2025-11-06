@@ -9,8 +9,8 @@
       "src": "client/package.json",
       "use": "@vercel/static-build",
       "config": {
-        "installCommand": "cd client && npm install",
-        "buildCommand": "cd client && npm run build",
+        "installCommand": "npm install --prefix client && npm install --prefix api",
+        "buildCommand": "npm run build --prefix client",
         "distDir": "client/dist"
       }
     }
